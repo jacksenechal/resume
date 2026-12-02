@@ -109,17 +109,23 @@ down.</li>
 discipline that makes human teams work is the necessary and sufficient
 foundation for agent teams, encoded into the harness and context.</li>
 <li><strong>GitHub as coordination substrate</strong>: issues, PRs, and
-Projects as the single ledger. Harness-enforced SDLC (independent
+Projects as the single ledger for work intake, review, and status, with
+status derived from verifiable state. Harness-enforced SDLC (independent
 fresh-context reviewer, green CI, supply-chain scanning, deployment
 smoke check) so agents move fast without breaking things.</li>
 <li><strong>Self-improving harness</strong>: orchestration agents run,
 observe, and refine the process, converging on and shipping their own
-refinements.</li>
+refinements within set bounds.</li>
+<li><strong>Measured agent quality</strong>: found a quality drop-off at
+around 700 lines per PR (measured as agent rework before review), capped
+PRs at 500 and later 600 lines, and held quality while completing
+long-horizon tasks.</li>
 <li>Governance built into the system: every change passes an independent
 reviewer, automated testing, supply-chain security scanning, and a
 deployment verification step.</li>
-<li><strong>Next.js, Vercel, Cloudflare</strong> stack: robust tooling
-and feedback loops for strong agentic traction.</li>
+<li><strong>Stack chosen for agents</strong>: React, TypeScript,
+Next.js, Vercel, and Cloudflare, selected for robust tooling and
+feedback loops that give agents strong traction.</li>
 <li><strong>Product ownership</strong>: rapid prototyping, requirements
 gathering, defining and prioritizing the work, and verifying output
 against deployed previews on behalf of a non-technical user base.</li>
@@ -133,14 +139,20 @@ corporation’s engineering team.</em></p>
 <ul>
 <li>Originated and co-architected <a
 href="https://humanebench.ai">HumaneBench.ai</a>, an open-source AI
-evaluation framework built on AISI Inspect.</li>
+evaluation framework built on AISI Inspect that measures how models
+treat users under pressure.</li>
 <li>Fractional CTO to the team that built and maintains it, shaping
 architecture, scoring design, multi-provider support, documentation, and
 positioning.</li>
 <li>Designing and building a real-time evaluation classifier that scores
-AI behavior against those standards inline at sub-100ms.</li>
+AI behavior against HumaneBench rubrics inline at sub-100ms, fast enough
+to sit in a production request path.</li>
 <li>Designing telemetry for operational visibility and evaluation
-feedback loops.</li>
+feedback loops that inform system-prompt iteration and fine-tuning.</li>
+<li>Built the team’s publishing system: a deliberately simple Vue.js
+site with an agent context file so non-technical teammates could edit
+it, with full continuous delivery on Cloudflare (preview deployment per
+PR, required review, auto-deploy on merge).</li>
 <li>Curating the technical roadmap: production monitoring, multi-turn
 evaluation, adoption maturity models.</li>
 </ul>
@@ -153,12 +165,13 @@ Remote</h4>
 <p><em>Scope: co-founder; owned front-end and design delivery, including
 outside design contractors.</em></p>
 <ul>
-<li>Owned the front end of a production consumer subscription app: Rails
-views, JavaScript, HTML/CSS, Tailwind, responsive UI/UX.</li>
+<li>Co-founded one of the first AI-native astrology apps, an LLM-powered
+consumer subscription product, and owned its front end: Rails views,
+JavaScript, HTML/CSS, Tailwind, responsive UI/UX.</li>
 <li>Led design and UX delivery: worked directly with freelance
 designers, translated Figma into the Rails framework.</li>
-<li>Collaborated on the back end: Rails MVC, Stripe subscription
-billing, SSO authentication.</li>
+<li>Collaborated on the back end: Rails MVC, Stripe subscription billing
+and payment processing, SSO authentication.</li>
 <li>Partnered with co-founders on product direction, roadmap, and
 prioritization.</li>
 </ul>
@@ -174,7 +187,8 @@ Run, Helm.</li>
 <li>Built CI/CD primitives the rest of engineering used: mono-repo
 conditional workflows, workload identity federation, continuous
 delivery.</li>
-<li>Stood up a customer support and incident response workflow, and
+<li>Owned build-vs-buy for support and incident response: selected
+incident.io, built a Slack support agent from scratch in Python, and
 onboarded staff and customers onto it.</li>
 </ul>
 <h3 id="engineering-manager-principal-software-engineer">Engineering
@@ -198,12 +212,17 @@ tooling so teams could ship without waiting on us. Owned the roadmap
 while staying hands-on in code, architecture, and review.</li>
 <li>Led the multi-year modernization of that platform from legacy
 infrastructure to cloud-native: the whole Rails monolith and its service
-ecosystem onto Kubernetes with Terraform and Ansible, the primary MySQL
-database onto RDS, and HashiCorp Vault stood up as an internal secrets
-service.</li>
+ecosystem onto Kubernetes with Terraform and Ansible, and HashiCorp
+Vault stood up as an internal secrets service, replacing hand-built
+systems with reproducible, auditable configuration. Moved an unstable,
+segfaulting production MySQL onto RDS, eliminating an entire class of
+outages.</li>
 <li>Rebuilt the team after mass departures: inherited a one-person
 DevOps team and rebuilt hiring, onboarding, documentation, and on-call
 practice into a stable team with strong developer relations.</li>
+<li><strong>Reliability and sustainable on-call</strong>: cut on-call
+incidents from roughly weekly to roughly quarterly and built an on-call
+rotation the team could sustain. Strong team retention followed.</li>
 <li>Led a transition team that took ownership of the BI/analytics
 pipeline and migrated it to Kubernetes.</li>
 <li><strong>M-Bridge Integration Platform</strong> (2.5 yrs): Took over
@@ -217,8 +236,8 @@ including relational, document, and cache stores.</li>
 its Redux state management, alongside the platform and infrastructure
 work.</li>
 <li>Grew multiple junior engineers into senior SWE and Engineering
-Manager roles; led interviewing and hiring. Top Performer Award,
-2021.</li>
+Manager roles, and mentored engineers across teams; led interviewing and
+hiring. Top Performer Award, 2021.</li>
 </ul>
 <h3 id="lead-developer-co-founder">Lead Developer, Co-founder</h3>
 <h4 id="pegg-2014---2017-san-francisco-ca">Pegg | 2014 - 2017 | San
@@ -239,8 +258,9 @@ testing and CI at OnForce. Architected the initial release of
 mynewsletterbuilder.com and built its dev team at JBA Network.</p>
 <h2 id="open-source-projects">Open Source Projects</h2>
 <p><strong>Scan MCP</strong> (2024 - Present): MCP server giving AI
-agents control of document scanners. Privacy-first architecture, device
-discovery, JSON Schema validation, stdio and HTTP transports.
+agents control of document scanners, exposing scanner discovery and
+capture as tools an agent calls. Privacy-first architecture, JSON Schema
+validation, stdio and HTTP transports so it runs locally or remotely.
 TypeScript/Node.js. <a
 href="https://github.com/jacksenechal/scan-mcp">github.com/jacksenechal/scan-mcp</a></p>
 <p><strong>HumaneBench</strong> (2024 - Present): Open-source LLM
@@ -250,25 +270,45 @@ href="https://github.com/buildinghumanetech/humanebench">github.com/buildinghuma
 <h2 id="skills">Skills</h2>
 <ul>
 <li><strong>Languages &amp; Frameworks</strong>: Python, TypeScript,
-JavaScript, React, Vue, Node.js, Ruby on Rails, Bash, HTML, CSS,
-Tailwind.</li>
+JavaScript, React, Vue, Next.js, Node.js, Ruby on Rails, Bash, HTML,
+CSS, Tailwind.</li>
 <li><strong>Front-end</strong>: responsive design, UI/UX collaboration
 with designers, Figma handoff.</li>
-<li><strong>Back-end &amp; Data</strong>: API design, microservices,
-distributed systems, PostgreSQL, MySQL, MongoDB, Redis, Stripe,
-SSO/auth.</li>
-<li><strong>AI/LLM</strong>: LLM evaluation frameworks (AISI Inspect),
-MCP servers, chatbot development, prompt engineering, context
-augmentation, agentic coding workflows.</li>
-<li><strong>Infrastructure &amp; CI/CD</strong>: AWS, GCP, Kubernetes,
-Docker, Terraform, Pulumi, Ansible, Helm, GitHub Actions, CircleCI,
-infrastructure as code, automated testing, TDD.</li>
+<li><strong>Back-end &amp; Data</strong>: API design, systems
+architecture, microservices, distributed systems, PostgreSQL, MySQL,
+MongoDB, Redis, Stripe, SSO/auth, observability and
+instrumentation.</li>
+<li><strong>AI/LLM</strong>: LLM evaluation frameworks (AISI Inspect,
+rubric-based scoring, real-time classification), multi-provider
+evaluation design, evaluation telemetry, MCP servers and tool use,
+chatbot development, prompt engineering, context augmentation, agentic
+coding workflows and harness design, Claude Code and orchestrated
+subagents.</li>
+<li><strong>Infrastructure &amp; CI/CD</strong>: AWS, GCP (Google
+Cloud), Kubernetes, Docker, Terraform, Pulumi, Ansible, Helm, HashiCorp
+Vault, Vercel, Cloudflare, GitHub Actions, CircleCI, CI/CD,
+infrastructure as code, supply-chain security scanning, automated
+testing, TDD.</li>
 <li><strong>Product</strong>: Roadmap ownership, product discovery with
 users, prioritization, scope negotiation, cross-functional
 collaboration.</li>
-<li><strong>Leadership</strong>: Team building, hiring, coaching and
-mentoring, roadmap ownership, org change management, stakeholder
-engagement.</li>
+</ul>
+<h2 id="leadership-practice">Leadership Practice</h2>
+<ul>
+<li><strong>Governance and standards</strong>: policy, review gates,
+change control, and documented practice.</li>
+<li><strong>Modernization</strong>: legacy system replacement, cloud
+migration, data platform migration, phased cutover planning,
+zero-downtime delivery.</li>
+<li><strong>Operations</strong>: monitoring and alerting, incident
+response and postmortems, on-call design, disaster recovery, security
+posture and access management.</li>
+<li><strong>Vendor and cost discipline</strong>: platform and vendor
+selection on cost, risk, and long-term maintainability.</li>
+<li><strong>People</strong>: team building, hiring, coaching and
+mentoring, roadmap ownership, growing individual contributors into
+senior and management roles, cross-functional partnership, org change
+management, stakeholder engagement.</li>
 </ul>
 <h2 id="education">Education</h2>
 <h3 id="ba-in-mathematics-minor-in-computer-science">BA in Mathematics,
