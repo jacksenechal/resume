@@ -74,7 +74,7 @@ Engineering and platform leader with 6+ years leading teams, and a repeat founde
 #### Pegg | 2014 - 2017 | San Francisco, CA
 
 - Co-founded and led development of a cross-platform mobile product from scratch.
-- Established the engineering workflow the team ran on: peer review, automated testing, and continuous delivery.
+- Established the engineering workflow the team ran on: pair programming, automated testing, CI, and rapid deployment.
 - Co-led product strategy, monetization, and launch planning.
 
 ### Earlier Career (2001 - 2014)
