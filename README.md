@@ -6,7 +6,7 @@ A markdown-based resume with HTML and PDF publishing, plus an agentic workflow f
 
 Edit `resume.md`, then run `./_publish` to generate `index.html` and `resume.pdf`.
 
-Live version: [jacksenechal.com/resume](http://jacksenechal.com/resume/)
+Live version (one role archetype, not main): [jacksenechal.com/resume](https://jacksenechal.com/resume/)
 
 ## Forking This Repo
 
@@ -19,16 +19,18 @@ This repo is designed to be forked and adapted. If you do:
 
 This repo uses AI coding agents (Claude Code, Copilot, Cursor, etc.) to tailor resumes for specific roles and job applications. The workflow is organized around branches:
 
-- **`role/<target>`** — Reusable baselines for role archetypes (e.g., `role/engineering-lead`, `role/infrastructure-engineer`).
-- **`job/<target>`** — One-off variants for specific job applications, branched from the closest role.
-- **`main`** — The canonical resume and repo-level configuration.
+- **`main`**: The master record: every fact, bullet, skill and recommendation any variant uses. Longer than any single résumé.
+- **`role/<target>`**: Role archetypes cut from main (e.g., `role/engineering-lead`, `role/ai-engineer`). Main is merged into them to carry corrections forward.
+- Per-application variants are tailored outside this repo, so the list of applications stays private.
+
+The live version at jacksenechal.com/resume is one archetype, chosen in the website repo, not main.
 
 Key files for agents:
 
 | File | Purpose |
 |------|---------|
 | [AGENTS.md](AGENTS.md) | Operational SOPs: branching, workflow, publishing, ATS formatting |
-| `resume.md` | Source of truth for resume content |
+| `resume.md` | Résumé content (on main, the master record) |
 | `_publish` | Generates `index.html` and `resume.pdf` from `resume.md` |
 
 ## Requirements
