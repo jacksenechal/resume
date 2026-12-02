@@ -4,7 +4,7 @@
 
 **Located in Novato, CA**<br>
 Phone: 415-779-2701<br>
-Email: <jacksenechal@gmail.com><br>
+Email: <hello@jacksenechal.com><br>
 GitHub: [github.com/jacksenechal](https://github.com/jacksenechal)<br>
 LinkedIn: [linkedin.com/in/jacksenechal](https://linkedin.com/in/jacksenechal)
 
