@@ -6,12 +6,27 @@ Guidance for working in this resume repo.
 
 This repo maintains **only two kinds of thing**:
 
-- `main` — Jack Senechal's **canonical résumé** (`resume.md`), the public source of truth,
-  published to HTML and PDF.
-- `role/*` branches — reusable **role archetypes** (generic role positionings, e.g.
+- `main`: the **master record**: every fact, bullet, skill, project and recommendation any
+  version of the résumé uses, so it runs longer than any one résumé. It is the source of
+  truth, not a résumé anyone is sent, and it is not what the website shows.
+- `role/*` branches: reusable **role archetypes** (generic role positionings, e.g.
   `role/technology-executive`, `role/engineering-manager`, `role/infrastructure-engineer`,
-  `role/engineering-lead`, `role/ai-tooling-engineer`, `role/ai-engineer`). Archetypes are **generic**: no company
-  names, no per-application tailoring.
+  `role/engineering-lead`, `role/ai-tooling-engineer`, `role/ai-engineer`). Each is a **cut of
+  main**: it selects, orders, and rewrites the positioning lines (summary, section framing),
+  but does not introduce facts main lacks. Archetypes are **generic**: no company names, no
+  per-application tailoring.
+
+New content goes onto `main` first, then reaches archetypes by merge. A fact first written on
+an archetype is a bug: add it to `main` too.
+
+## What the website shows
+
+jacksenechal.com/resume serves one archetype: the branch named by `resume_branch` in the site
+repo's `_config.yml` (currently `role/ai-engineer`). The site fetches that branch's head at
+every build, with nothing pinned, so it shows whatever is pushed there as of the last
+`./publish` in the site repo. Pushing that branch is publishing: `sync_archetypes.sh`
+republishes the site whenever it moves the branch. After pushing it any other way, run the
+site's `./publish` yourself.
 
 Generated artifacts (`index.html`, `resume.pdf`) are kept up to date in commits that change
 résumé content.
@@ -60,6 +75,21 @@ on-demand pass:
   clean, recent merge-base so future syncs stay thin.
 
 Never `rebase` a public `role/*` branch (it force-pushes shared history); always merge or refresh.
+
+### Adding content to main without spreading it
+
+A merge carries every addition on `main` into every archetype, including the one the website
+shows. That is right for corrections and for facts every version should carry. For content
+only some archetypes want (a section, a skill line, a recommendation), mark it merged in the
+others without taking it, right after committing it on `main`:
+
+```bash
+git checkout role/<name> && git merge -s ours --no-edit main && git push origin role/<name>
+```
+
+`-s ours` discards **all** of main's unmerged changes for that branch, so the branch must be
+up to date with `main` before the new commit (`git rev-list --count role/<name>..main` is 1).
+Run `sync_archetypes.sh` first if it is not.
 
 ### Workflow for a main/archetype edit
 
