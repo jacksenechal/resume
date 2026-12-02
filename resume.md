@@ -131,16 +131,36 @@ Full-stack consulting and lead roles in Ruby on Rails, Node.js, and D3 (OpenTest
 
 *— Wesley Morlock, Engineering Director, Kantata*
 
-"With Jack, the more complex the problem, the more simple his solutions. Master Senechal is more than a mind to be reckoned with, he's an integrative capacity builder with a wide range of technological expertise. If there is anything that can be done through web development, Jack can figure out how to do it, and make it happen."
-
-*— Adam Apollo, Cofounder & CEO, Superluminal Systems*
-
-"Jack has a flair for finding better, faster, and more reliable ways to get things done. He advocates best practices, like unit testing, and has a deep knowledge of OO architecture. Jack thinks on his toes, and will always be there with the team at 4 a.m. if circumstance requires it."
-
-*— Greg Whitescarver, Founder, Mojave*
-
-"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging GitOps situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions."
+"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging gitops situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions, maybe tinkering in some kind of script that would make the manual processes easier and more resilient. Everyone would be lucky to have someone like him in their teams!"
 
 *— Cesar Palafox Garza, Principal Software Engineer, Kantata*
 
-[See additional recommendations on LinkedIn](https://linkedin.com/in/jacksenechal)
+"Jack's ability to take on any and all projects was a core value for the migration to Kubernetes at Kantata Inc. His ability to focus in on the core Developer UX for his solutions lead to many everlasting contributions to the tech stack. His range of expertise spans multiple disciplines, allowing for full-stack solutioning from initial architecture and design, through implementation, and ongoing operations. I would recommend Jack without question, he would be a great addition to any team."
+
+*— Jon Bardin, Engineer, Kantata*
+
+"Jack provided invaluable leadership as a Principal Software Engineer at Kantata. He was a powerful voice for the technology but made sure to advocate for changes that were also certain to provide immediate impact to the customer. I highly recommend Jack as a excellent dev ops engineer and as a technical leader."
+
+*— Nathan Perry, Principal Software Engineer, Kantata*
+
+"Jack is talented both as software developer and as an operations engineer. While working together in a Principal Engineer capacity, I saw how passionate Jack is about helping his colleagues and his organization level up. He is a great engineer with excellent leadership and organizational abilities."
+
+*— Jason Larsen, Software Engineering Manager, Kantata*
+
+"Jack is a great co-worker. He is awesome at understanding the direction teams need to go to make important improvements in Kantata’s Engineering organization as a whole. He has been instrumental in building and implementing strategies to upgrade Ruby, Rails, and React. If I had any questions about infrastructure and Kubernetes he would be able to answer and provide solid explanations to the entire team."
+
+*— Justin Hurstwright, Principal Software Engineer, Kantata*
+
+"Jack is a phenomenal resource to work with. He is very knowledgeable about programming and cloud infrastructure and is always eager to learn new things."
+
+*— Donovan Hubbard, Senior DevOps Engineer, Kantata*
+
+"Jack has a flair for finding better, faster, and more reliable ways to get things done. He advocates best practices, like unit testing, and has a deep knowledge of OO architecture. Jack thinks on his toes, and will always be there with the team at 4 a.m. if circumstance requires it. `:%s/average developers/developers like jack/g` if you know what's good for you."
+
+*— Greg Whitescarver, Founder, Mojave*
+
+"With Jack, the more complex the problem, the more simple his solutions. From eradicating dynamic php bugs to providing innovative javascript capabilities, Master Senechal is more than a mind to be reckoned with, he's an integrative capacity builder with a wide range of technological expertise. If there is anything that can be done through web development, Jack can figure out how to do it, and make it happen."
+
+*— Adam Apollo, Cofounder & CEO, Superluminal Systems*
+
+[See all recommendations on LinkedIn](https://linkedin.com/in/jacksenechal)
