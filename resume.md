@@ -29,7 +29,7 @@ Hands-on engineering lead with **6+ years leading teams** while staying deep in 
 - **Core thesis**: the same DevOps and project-management discipline that makes human teams work is the necessary and sufficient foundation for agent teams, encoded into the harness and context.
 - **GitHub as coordination substrate**: issues, PRs, and Projects as the single ledger. Harness-enforced SDLC (independent fresh-context reviewer, green CI, supply-chain scanning, deployment smoke check) so agents move fast without breaking things.
 - **Self-improving harness**: orchestration agents run, observe, and refine the process, converging on and shipping their own refinements.
-- Governance built into the system: every change passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
+- Governance built into the system: every PR passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
 - **Next.js, Vercel, Cloudflare** stack: robust tooling and feedback loops for strong agentic traction.
 - **Product ownership**: rapid prototyping, requirements gathering, defining and prioritizing the work, and verifying output against deployed previews on behalf of a non-technical user base.
 
