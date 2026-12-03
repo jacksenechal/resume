@@ -32,7 +32,7 @@ Full-stack engineering leader and founder with a strong record shipping producti
 - **GitHub as coordination substrate**: issues, PRs, and Projects as the single ledger for work intake, review, and status, with status derived from verifiable state. Harness-enforced SDLC (independent fresh-context reviewer, green CI, supply-chain scanning, deployment smoke check) so agents move fast without breaking things.
 - **Self-improving harness**: orchestration agents run, observe, and refine the process, converging on and shipping their own refinements within set bounds.
 - **Measured agent quality**: found a quality drop-off at around 700 lines per PR (measured as agent rework before review), capped PRs at 500 and later 600 lines, and held quality while completing long-horizon tasks.
-- Governance built into the system: every change passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
+- Governance built into the system: every PR passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
 - **Stack chosen for agents**: React, TypeScript, Next.js, Vercel, and Cloudflare, selected for robust tooling and feedback loops that give agents strong traction.
 - **Product ownership**: rapid prototyping, requirements gathering, defining and prioritizing the work, and verifying output against deployed previews on behalf of a non-technical user base.
 
