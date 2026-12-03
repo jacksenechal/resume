@@ -25,7 +25,7 @@ Engineering and platform leader with 6+ years leading teams, and a repeat founde
 *Scope: designs the delivery process and governance model; owns product and prioritization.*
 
 - Designing and running AI-assisted delivery pipelines that carry engineering work from requirement to production, with a human accountable for scope, priority, and acceptance.
-- **Governance built into the system**: every change passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
+- **Governance built into the system**: every PR passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
 - Using a single durable system of record for work intake, review, and status, with status derived from verifiable reality rather than maintained by hand in a tracker nobody trusts.
 - Practical view of where AI adoption pays off and where it does not, grounded in running it daily rather than in vendor claims.
 
