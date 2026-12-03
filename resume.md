@@ -27,7 +27,7 @@ AI engineer building production LLM systems: agentic delivery pipelines, evaluat
 *Scope: designs the delivery process and governance model; owns product and prioritization.*
 
 - Running a "software factory": an agent-driven delivery pipeline where coding agents implement and a human owns the product. Production-quality output sustained over long-horizon iteration, which is where agentic development typically falls down.
-- **Harness design**: the same DevOps and project-management discipline that makes human teams work, encoded into agent context and enforced by the harness. Every change passes an independent fresh-context reviewer, green CI, supply-chain scanning, and a deployment smoke check before it ships.
+- **Harness design**: the same DevOps and project-management discipline that makes human teams work, encoded into agent context and enforced by the harness. Every PR passes an independent fresh-context reviewer, green CI, supply-chain scanning, and a deployment smoke check before it ships.
 - **GitHub as coordination substrate**: issues, PRs, and Projects as the single ledger for agent work intake, review, and status.
 - **Self-improving harness**: orchestration agents tasked with running, observing, and refining the process, converging on and shipping their own refinements within set bounds.
 - **Measured agent quality**: found a quality drop-off at around 700 lines per PR (measured as agent rework before review), capped PRs at 500 and later 600 lines, and held quality while completing long-horizon tasks.
