@@ -50,7 +50,7 @@ and prioritization.
   agents move fast without breaking things.
 - Self-improving harness: orchestration agents run, observe, and refine
   the process, converging on and shipping their own refinements.
-- Governance built into the system: every change passes an independent
+- Governance built into the system: every PR passes an independent
   reviewer, automated testing, supply-chain security scanning, and a
   deployment verification step.
 - Next.js, Vercel, Cloudflare stack: robust tooling and feedback loops
