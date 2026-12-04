@@ -36,7 +36,7 @@ Engineering and platform leader with 6+ years leading teams, and a repeat founde
 
 - Originated and co-architected [HumaneBench.ai](https://humanebench.ai), an open-source framework for evaluating whether AI systems behave in the public interest, covering transparency, privacy, and user wellbeing.
 - Fractional CTO to the team that built and maintains it, shaping architecture, scoring design, multi-provider support, documentation, and positioning.
-- Designing and building a real-time evaluation classifier that scores AI behavior against those standards inline at sub-100ms.
+- Specified, designed and built a proof-of-concept real-time classifier that scores AI behavior against those standards inline, with the model forward pass measured at 15ms p95 per turn on one NVIDIA L4 GPU, inside a 100ms end-to-end budget.
 - Designing telemetry for operational visibility and evaluation feedback loops.
 - Curating the technical roadmap: production monitoring, multi-turn evaluation, adoption maturity models.
 
@@ -54,7 +54,7 @@ Engineering and platform leader with 6+ years leading teams, and a repeat founde
 
 *Scope: cloud platform serving production customer workloads.*
 
-- Architected and operated a cloud platform running production customer workloads, with reliability, security, and repeatability as the standard.
+- Co-built and co-owned a cloud platform running production customer workloads, with reliability, security, and repeatability as the standard.
 - Implemented infrastructure as code so environments were provisioned from reviewed, version-controlled definitions instead of by hand.
 - Stood up a customer support and incident response workflow, and onboarded staff and customers onto it.
 
