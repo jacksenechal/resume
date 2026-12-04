@@ -73,8 +73,10 @@ factories,” applying the same planning, review, and CI-gate discipline
 to agent teams that makes human teams work.</li>
 <li><strong>Platform leadership</strong>: built the platform an entire
 engineering org ran on, and rebuilt the team after mass departures.</li>
-<li><strong>Reliability</strong>: cut platform error rates roughly 100x,
-on-call incidents from weekly to quarterly.</li>
+<li><strong>Reliability</strong>: led work that cut error rates roughly
+100x on an integration platform, and a team reliability push that cut
+on-call incidents on the infrastructure platform from roughly weekly to
+roughly quarterly.</li>
 <li><strong>Cross-functional partner</strong>: partnered with product,
 security, and application groups on standards adopted
 organization-wide.</li>
@@ -102,9 +104,9 @@ foundation for agent teams, encoded into the harness and context.</li>
 Projects as the single ledger. Harness-enforced SDLC (independent
 fresh-context reviewer, green CI, supply-chain scanning, deployment
 smoke check) so agents move fast without breaking things.</li>
-<li><strong>Self-improving harness</strong>: orchestration agents run,
-observe, and refine the process, converging on and shipping their own
-refinements.</li>
+<li><strong>Self-improving harness, by design</strong>: orchestration
+agents are tasked with running, observing and refining the process, and
+ship their refinements within set bounds.</li>
 <li>Governance built into the system: every PR passes an independent
 reviewer, automated testing, supply-chain security scanning, and a
 deployment verification step.</li>
@@ -127,8 +129,10 @@ evaluation framework built on AISI Inspect.</li>
 <li>Fractional CTO to the team that built and maintains it, shaping
 architecture, scoring design, multi-provider support, documentation, and
 positioning.</li>
-<li>Designing and building a real-time evaluation classifier that scores
-AI behavior against those standards inline at sub-100ms.</li>
+<li>Specified, designed and built a proof-of-concept real-time
+classifier that scores AI behavior against those standards inline, with
+the model forward pass measured at 15ms p95 per turn on one NVIDIA L4
+GPU, inside a 100ms end-to-end budget.</li>
 <li>Designing telemetry for operational visibility and evaluation
 feedback loops.</li>
 <li>Curating the technical roadmap: production monitoring, multi-turn
@@ -158,9 +162,8 @@ prioritization.</li>
 <p><em>Scope: cloud platform serving production customer
 workloads.</em></p>
 <ul>
-<li>Architected and implemented a cloud platform serving customer
-workloads at an early-stage startup. Python, Pulumi, GCP, GKE, Cloud
-Run, Helm.</li>
+<li>Co-built and co-owned a cloud platform serving customer workloads at
+an early-stage startup. Python, Pulumi, GCP, GKE, Cloud Run, Helm.</li>
 <li>Built CI/CD primitives the rest of engineering used: mono-repo
 conditional workflows, workload identity federation, continuous
 delivery.</li>
