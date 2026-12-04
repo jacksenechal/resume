@@ -70,8 +70,10 @@ production infrastructure, mostly at startups.</p>
 engineering org ran on.</li>
 <li><strong>Modernization at scale</strong>: multi-year legacy monolith
 to cloud-native (Kubernetes, Terraform, Ansible).</li>
-<li><strong>Reliability</strong>: cut platform error rates roughly 100x,
-on-call incidents from weekly to quarterly.</li>
+<li><strong>Reliability</strong>: led work that cut error rates roughly
+100x on an integration platform, and a team reliability push that cut
+on-call incidents on the infrastructure platform from roughly weekly to
+roughly quarterly.</li>
 <li><strong>Zero-downtime migration</strong>: Heroku to Google Cloud
 (GKE and Cloud SQL), including relational, document, and cache
 stores.</li>
@@ -101,9 +103,9 @@ foundation for agent teams, encoded into the harness and context.</li>
 Projects as the single ledger. Harness-enforced SDLC (independent
 fresh-context reviewer, green CI, supply-chain scanning, deployment
 smoke check) so agents move fast without breaking things.</li>
-<li><strong>Self-improving harness</strong>: orchestration agents run,
-observe, and refine the process, converging on and shipping their own
-refinements.</li>
+<li><strong>Self-improving harness, by design</strong>: orchestration
+agents are tasked with running, observing and refining the process, and
+ship their refinements within set bounds.</li>
 <li><strong>Product ownership</strong>: rapid prototyping, requirements
 gathering, defining and prioritizing the work, and verifying output
 against deployed previews on behalf of a non-technical user base.</li>
@@ -121,8 +123,10 @@ evaluation framework built on AISI Inspect.</li>
 <li>Fractional CTO to the team that built and maintains it, shaping
 architecture, scoring design, multi-provider support, documentation, and
 positioning.</li>
-<li>Designing and building a real-time evaluation classifier that scores
-AI behavior against those standards inline at sub-100ms.</li>
+<li>Specified, designed and built a proof-of-concept real-time
+classifier that scores AI behavior against those standards inline, with
+the model forward pass measured at 15ms p95 per turn on one NVIDIA L4
+GPU, inside a 100ms end-to-end budget.</li>
 <li>Curating the technical roadmap: production monitoring, multi-turn
 evaluation, adoption maturity models.</li>
 </ul>
@@ -146,9 +150,8 @@ billing, SSO authentication.</li>
 <p><em>Scope: cloud platform serving production customer
 workloads.</em></p>
 <ul>
-<li>Architected and implemented a cloud platform serving customer
-workloads at an early-stage startup. Python, Pulumi, GCP, GKE, Cloud
-Run, Helm.</li>
+<li>Co-built and co-owned a cloud platform serving customer workloads at
+an early-stage startup. Python, Pulumi, GCP, GKE, Cloud Run, Helm.</li>
 <li>Built CI/CD primitives the rest of engineering used: mono-repo
 conditional workflows, workload identity federation, continuous
 delivery.</li>
