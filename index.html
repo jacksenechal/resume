@@ -76,7 +76,8 @@ review, green CI, supply-chain scanning, and deployment smoke checks, so
 speed does not trade off against fragility.</li>
 <li><strong>AI/LLM hands-on</strong>: originated an open-source LLM
 evaluation framework built on AISI Inspect, ships an MCP server, and
-built a <strong>sub-100ms</strong> real-time evaluation classifier.</li>
+built a proof-of-concept real-time evaluation classifier (15ms p95 model
+time on an L4, against a 100ms end-to-end budget).</li>
 <li><strong>Platform builder</strong>: turns recurring one-off requests
 into shared primitives and self-serve tooling other engineers build
 on.</li>
@@ -104,9 +105,9 @@ foundation for agent teams, encoded into the harness and context.</li>
 Projects as the single ledger. Harness-enforced SDLC (independent
 fresh-context reviewer, green CI, supply-chain scanning, deployment
 smoke check) so agents move fast without breaking things.</li>
-<li><strong>Self-improving harness</strong>: orchestration agents run,
-observe, and refine the process, converging on and shipping their own
-refinements.</li>
+<li><strong>Self-improving harness, by design</strong>: orchestration
+agents are tasked with running, observing and refining the process, and
+ship their refinements within set bounds.</li>
 <li>Governance built into the system: every PR passes an independent
 reviewer, automated testing, supply-chain security scanning, and a
 deployment verification step.</li>
@@ -129,8 +130,10 @@ evaluation framework built on AISI Inspect.</li>
 <li>Fractional CTO to the team that built and maintains it, shaping
 architecture, scoring design, multi-provider support, documentation, and
 positioning.</li>
-<li>Designing and building a real-time evaluation classifier that scores
-AI behavior against those standards inline at sub-100ms.</li>
+<li>Specified, designed and built a proof-of-concept real-time
+classifier that scores AI behavior against those standards inline, with
+the model forward pass measured at 15ms p95 per turn on one NVIDIA L4
+GPU, inside a 100ms end-to-end budget.</li>
 <li>Designing telemetry for operational visibility and evaluation
 feedback loops.</li>
 <li>Curating the technical roadmap: production monitoring, multi-turn
@@ -160,9 +163,8 @@ prioritization.</li>
 <p><em>Scope: cloud platform serving production customer
 workloads.</em></p>
 <ul>
-<li>Architected and implemented a cloud platform serving customer
-workloads at an early-stage startup. Python, Pulumi, GCP, GKE, Cloud
-Run, Helm.</li>
+<li>Co-built and co-owned a cloud platform serving customer workloads at
+an early-stage startup. Python, Pulumi, GCP, GKE, Cloud Run, Helm.</li>
 <li>Built CI/CD primitives the rest of engineering used: mono-repo
 conditional workflows, workload identity federation, continuous
 delivery.</li>
