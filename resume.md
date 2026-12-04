@@ -28,7 +28,7 @@ Hands-on engineering lead with **6+ years leading teams** while staying deep in 
 - Running "software factories": agent-driven delivery pipelines that carry engineering work from spec to shipped, with a human owning the product. Speed without fragility: production-quality output over long-horizon iteration, where agentic development typically falls down.
 - **Core thesis**: the same DevOps and project-management discipline that makes human teams work is the necessary and sufficient foundation for agent teams, encoded into the harness and context.
 - **GitHub as coordination substrate**: issues, PRs, and Projects as the single ledger. Harness-enforced SDLC (independent fresh-context reviewer, green CI, supply-chain scanning, deployment smoke check) so agents move fast without breaking things.
-- **Self-improving harness**: orchestration agents run, observe, and refine the process, converging on and shipping their own refinements.
+- **Self-improving harness, by design**: orchestration agents are tasked with running, observing and refining the process, and ship their refinements within set bounds.
 - Governance built into the system: every PR passes an independent reviewer, automated testing, supply-chain security scanning, and a deployment verification step.
 - **Next.js, Vercel, Cloudflare** stack: robust tooling and feedback loops for strong agentic traction.
 - **Product ownership**: rapid prototyping, requirements gathering, defining and prioritizing the work, and verifying output against deployed previews on behalf of a non-technical user base.
@@ -40,7 +40,7 @@ Hands-on engineering lead with **6+ years leading teams** while staying deep in 
 
 - Originated and co-architected [HumaneBench.ai](https://humanebench.ai), an open-source AI evaluation framework built on AISI Inspect.
 - Fractional CTO to the team that built and maintains it, shaping architecture, scoring design, multi-provider support, documentation, and positioning.
-- Designing and building a real-time evaluation classifier that scores AI behavior against those standards inline at sub-100ms.
+- Specified, designed and built a proof-of-concept real-time classifier that scores AI behavior against those standards inline, with the model forward pass measured at 15ms p95 per turn on one NVIDIA L4 GPU, inside a 100ms end-to-end budget.
 - Designing telemetry for operational visibility and evaluation feedback loops.
 - Curating the technical roadmap: production monitoring, multi-turn evaluation, adoption maturity models.
 
@@ -59,7 +59,7 @@ Hands-on engineering lead with **6+ years leading teams** while staying deep in 
 
 *Scope: cloud platform serving production customer workloads.*
 
-- Architected and implemented a cloud platform serving customer workloads at an early-stage startup. Python, Pulumi, GCP, GKE, Cloud Run, Helm.
+- Co-built and co-owned a cloud platform serving customer workloads at an early-stage startup. Python, Pulumi, GCP, GKE, Cloud Run, Helm.
 - Built CI/CD primitives the rest of engineering used: mono-repo conditional workflows, workload identity federation, continuous delivery.
 - Stood up a customer support and incident response workflow, and onboarded staff and customers onto it.
 
