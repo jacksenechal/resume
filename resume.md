@@ -17,7 +17,7 @@ Full-stack engineering leader and founder with a strong record shipping producti
 - **LLM evaluation**: originated HumaneBench, one of the benchmarks MIT Media Lab's ImpactBench builds on.
 - **Platform leadership**: built the platform an entire engineering org ran on.
 - **Modernization at scale**: multi-year legacy monolith to cloud-native.
-- **Reliability**: led work that cut platform error rates roughly 100x and on-call incidents from weekly to quarterly.
+- **Reliability**: led work that cut error rates roughly 100x on an integration platform, and a team reliability push that cut on-call incidents on the infrastructure platform from roughly weekly to roughly quarterly.
 - **Developing people**: grew multiple engineers into senior and management roles.
 - **Founder, repeatedly**: product, infrastructure, and launch.
 
