@@ -119,7 +119,7 @@ Full-stack consulting and lead roles in Ruby on Rails, Node.js, and D3 (OpenTest
 
 *— Wesley Morlock, Engineering Director, Kantata*
 
-"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging GitOps situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions."
+"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging gitops situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions..."
 
 *— Cesar Palafox Garza, Principal Software Engineer, Kantata*
 
