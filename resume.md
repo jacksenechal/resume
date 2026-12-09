@@ -114,7 +114,7 @@ Full-stack consulting and lead roles in Ruby on Rails, Node.js, and D3 (OpenTest
 
 *— Wesley Morlock, Engineering Director, Kantata*
 
-"With Jack, the more complex the problem, the more simple his solutions. Master Senechal is more than a mind to be reckoned with, he's an integrative capacity builder with a wide range of technological expertise. If there is anything that can be done through web development, Jack can figure out how to do it, and make it happen."
+"With Jack, the more complex the problem, the more simple his solutions. ... Master Senechal is more than a mind to be reckoned with, he's an integrative capacity builder with a wide range of technological expertise. If there is anything that can be done through web development, Jack can figure out how to do it, and make it happen."
 
 *— Adam Apollo, Cofounder & CEO, Superluminal Systems*
 
@@ -122,7 +122,7 @@ Full-stack consulting and lead roles in Ruby on Rails, Node.js, and D3 (OpenTest
 
 *— Greg Whitescarver, Founder, Mojave*
 
-"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging GitOps situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions."
+"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging gitops situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions..."
 
 *— Cesar Palafox Garza, Principal Software Engineer, Kantata*
 
