@@ -41,7 +41,7 @@ Per-job résumé tailoring lives in the **private jobs repo**:
 
 - Copy the closest archetype into the application folder:
   `git -C ~/workspace/resume show role/<name>:resume.md > ~/workspace/jobs/applications/<id>/resume.md`
-- Tailor it there, then render with `~/workspace/agent-tools/skills/job-search/scripts/make_resume_pdf.sh`
+- Tailor it there, then render with the job-search skill's `scripts/make_resume_pdf.sh` (in the jobs repo, `.claude/skills/job-search/`)
   (self-contained; does not need this repo at runtime), to `applications/<id>/Resume - <Name> - <Role>.pdf`
   (always the named file, never a bare `resume.pdf`).
 - Full workflow: the `job-search` skill's `SKILL.md` (Stage 2) and `~/workspace/jobs/CLAUDE.md`
@@ -60,19 +60,17 @@ Only to change the canonical résumé or an archetype itself:
 
 ### Keeping archetypes current with main
 
-Archetypes drift behind `main` as the canonical résumé gains fixed facts and convention
-changes; a stale archetype tailors from wrong facts. They are kept current **lazily** — each is
-refreshed the next time its role is tailored (job-search skill, Stage 2 step 1b) — plus an
-on-demand pass:
+Archetypes drift behind `main` as the canonical résumé gains fixed facts and convention changes, and a stale archetype tailors from wrong facts. The job-search skill's `scripts/sync_archetypes.sh` (`/job-search sync-archetypes`) merges `main` into each `role/*`, regenerates the artifacts, and pushes. Generated-file conflicts (`index.html`, `resume.pdf`) are noise and get regenerated; `AGENTS.md` takes main's copy. The jobs repo's steward runs it before every daily apply pass and resolves any conflicts the same day.
 
-- `~/workspace/agent-tools/skills/job-search/scripts/sync_archetypes.sh` (`/job-search
-  sync-archetypes`) merges `main` into each `role/*`, regenerates artifacts, and pushes the ones
-  that merge cleanly. Generated-file conflicts (`index.html`, `resume.pdf`) are noise and get
-  regenerated; a `resume.md` conflict means the archetype has diverged too far for a merge.
-- A conflicted archetype needs a **content refresh**, not a forced merge: re-derive its
-  `resume.md` from current `main` plus the role's positioning (strip company/sector specifics,
-  apply the conventions below and current `facts.md`), `./_publish`, commit, push. This resets a
-  clean, recent merge-base so future syncs stay thin.
+### Resolving a merge conflict
+
+A `resume.md` conflict is the normal result of `main` editing a line an archetype rewrote. Merge `main` into the branch and resolve each hunk by one rule:
+
+- **Main wins on substance**: facts, numbers, scope, attribution, and the wording of shared experience bullets. Where main corrects a fact inside a line the archetype rewrote, keep the archetype's phrasing and carry the correction into it.
+- **The archetype wins on positioning**: its summary and headline, section framing, which bullets and sections it includes, and their order.
+- Never introduce a fact main lacks, never add company or posting specifics, and trim recommendation quotes only at sentence boundaries.
+
+Then `./_publish`, run the job-search skill's `check_claims.sh resume.md` until it is clean, commit, and rerun the sync script to push. A full content refresh (re-deriving the archetype from `main`) is for when the role's positioning itself needs rework, not for a conflict.
 
 Never `rebase` a public `role/*` branch (it force-pushes shared history); always merge or refresh.
 
