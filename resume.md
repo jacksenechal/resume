@@ -16,7 +16,7 @@ AI engineer building production LLM systems: agentic delivery pipelines, evaluat
 - **Agentic systems in production**: designs and operates agent-driven delivery pipelines that take engineering work from spec to shipped and enforce the SDLC in the harness itself.
 - **LLM evaluation**: originated and co-architected HumaneBench, an open-source evaluation framework on AISI Inspect and one of the benchmarks MIT Media Lab's ImpactBench builds on; built a proof-of-concept classifier that scores model behavior inline, with model time measured at 15ms p95 per turn on one GPU.
 - **Tool use for agents**: ships an MCP server, and works daily on both sides of the tool-use boundary.
-- **Platform and reliability depth**: built the infrastructure platform an engineering org ran on, led the rearchitecture that cut a production system's error rates roughly 100x, and led a multi-year migration to cloud-native.
+- **Platform and reliability depth**: built the infrastructure platform an engineering org ran on, led work that cut error rates roughly 100x on an integration platform, and led a multi-year migration to cloud-native.
 - **Leads and grows engineers**: close to seven years leading teams, with multiple juniors grown into senior and management roles.
 
 ## Industry Experience
@@ -115,7 +115,7 @@ Full-stack consulting and lead roles in Ruby on Rails, Node.js, and D3. Introduc
 
 *— Wesley Morlock, Engineering Director, Kantata*
 
-"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging gitops situations with patience and kindness, leading by example. Always diligent with his work, willing to roll up his sleeves to get things done and find creative solutions..."
+"Jack is a fantastic engineer always ready to help solve problems and more importantly, teach you how to solve them. He guided me and my team through a bunch of challenging gitops situations with patience and kindness, leading by example."
 
 *— Cesar Palafox Garza, Principal Software Engineer, Kantata*
 
