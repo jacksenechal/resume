@@ -90,15 +90,16 @@ than left to good intentions.</li>
 Consultant · AI-Native Software Delivery</h3>
 <h4 id="client-engagements-may-2026---present-remote">Client engagements
 | May 2026 - Present | Remote</h4>
-<p><em>Scope: designs the delivery process and governance model; owns
-product and prioritization.</em></p>
+<p><em>Scope: one client engagement to date, designing the delivery
+process and governance model and owning product and prioritization for a
+non-technical user base.</em></p>
 <ul>
 <li>Designing and running AI-assisted delivery pipelines that carry
-engineering work from requirement to production, with a human
-accountable for scope, priority, and acceptance.</li>
+engineering work from requirement to a beta release with real users,
+with a human accountable for scope, priority, and acceptance.</li>
 <li><strong>Governance built into the system</strong>: every PR passes
-an independent reviewer, automated testing, supply-chain security
-scanning, and a deployment verification step.</li>
+an independent fresh-context reviewer, green CI, supply-chain scanning,
+and a deployment smoke check.</li>
 <li>Using a single durable system of record for work intake, review, and
 status, with status derived from verifiable reality rather than
 maintained by hand in a tracker nobody trusts.</li>
@@ -114,19 +115,20 @@ corporation’s engineering team.</em></p>
 <ul>
 <li>Originated and co-architected <a
 href="https://humanebench.ai">HumaneBench.ai</a>, an open-source
-framework for evaluating whether AI systems behave in the public
-interest, covering transparency, privacy, and user wellbeing.</li>
+benchmark on AISI Inspect measuring whether AI models support human
+flourishing, especially when pressured to do otherwise.</li>
 <li>Fractional CTO to the team that built and maintains it, shaping
 architecture, scoring design, multi-provider support, documentation, and
 positioning.</li>
 <li>Specified, designed and built a proof-of-concept real-time
-classifier that scores AI behavior against those standards inline, with
-the model forward pass measured at 15ms p95 per turn on one NVIDIA L4
-GPU, inside a 100ms end-to-end budget.</li>
-<li>Designing telemetry for operational visibility and evaluation
-feedback loops.</li>
-<li>Curating the technical roadmap: production monitoring, multi-turn
-evaluation, adoption maturity models.</li>
+classifier that scores AI behavior against HumaneBench rubrics: a
+ModernBERT model trained to imitate the benchmark’s LLM judges, with the
+model forward pass measured at 15ms p95 per turn on one NVIDIA L4 GPU
+(batch of one, 1,024 tokens), inside a 100ms end-to-end budget for a
+production request path.</li>
+<li>Planned work: telemetry for operational visibility and evaluation
+feedback loops into system-prompt iteration and fine-tuning; production
+monitoring; multi-turn evaluation; adoption maturity models.</li>
 </ul>
 <h3 id="co-founder-software-engineer">Co-founder &amp; Software
 Engineer</h3>
@@ -151,13 +153,15 @@ prioritization.</li>
 <p><em>Scope: cloud platform serving production customer
 workloads.</em></p>
 <ul>
-<li>Co-built and co-owned a cloud platform running production customer
-workloads, with reliability, security, and repeatability as the
-standard.</li>
+<li>Co-built and co-owned the cloud platform behind Tobiko Cloud, the
+hosted offering for SQLMesh, serving production customer workloads, with
+reliability, security, and repeatability as the standard.</li>
 <li>Implemented infrastructure as code so environments were provisioned
 from reviewed, version-controlled definitions instead of by hand.</li>
-<li>Stood up a customer support and incident response workflow, and
-onboarded staff and customers onto it.</li>
+<li>Owned build-vs-buy for support and incident response: selected
+incident.io, and after finding no existing tool handled Slack-based
+support cleanly, built a Slack support agent from scratch in Python and
+onboarded teammates and customers onto it.</li>
 </ul>
 <h3 id="engineering-manager-principal-software-engineer">Engineering
 Manager / Principal Software Engineer</h3>
@@ -171,9 +175,9 @@ including the shared infrastructure platform relied on by every
 engineering team in the company. Partnered with product, security, and
 application groups on standards adopted organization-wide.</em></p>
 <ul>
-<li><strong>Internal Infrastructure Platform modernization</strong> (4
-yrs): Led a multi-year transformation of a long-lived codebase and its
-server estate onto cloud-native, infrastructure-as-code tooling,
+<li><strong>Internal Infrastructure Platform modernization</strong>
+(last 4 yrs): Led a multi-year transformation of a long-lived codebase
+and its server estate onto cloud-native, infrastructure-as-code tooling,
 replacing hand-built systems with reproducible, auditable configuration.
 Migrated the core application and its surrounding services onto a modern
 container platform, and moved an unstable production database onto a
@@ -187,22 +191,27 @@ transformation as change agent and technical authority across the
 company, setting standards other teams adopted because they worked, not
 because they were mandated. Owned roadmap, intake and triage of requests
 from every engineering team, and priority tradeoffs among them.</li>
-<li><strong>M-Bridge Integration Platform</strong> (2.5 yrs): Took over
-an unreliable agent-based integration platform connecting the SaaS to
-customer systems (Salesforce, HRIS, accounting) and led its
-rearchitecture into a dependable one. Cut error rates roughly 100x by
-instrumenting the system and fixing what the data pointed at. Executed a
-zero-downtime migration from Heroku to Google Cloud (GKE and Cloud SQL),
-including relational, document, and cache stores.</li>
-<li><strong>Reliability and sustainable operations</strong>: Drove a
-sustained push that dramatically reduced after-hours incident volume;
-strong retention and good working relationships across the engineering
-organization followed.</li>
+<li><strong>M-Bridge Integration Platform</strong> (prior 2.5 yrs): Took
+over an unreliable agent-based integration platform connecting the SaaS
+to customer systems (about thirty integrations to Salesforce, HRIS and
+accounting systems, with key contracts at risk) and led its
+rearchitecture into a dependable one. Chose to instrument failures
+first, then fix them in order of impact; with the team, error rates fell
+roughly 100x from roughly 30% within the first few months. Followed with
+a zero-downtime migration from Heroku to Google Cloud (GKE and Cloud
+SQL), including relational, document, and cache stores, with no
+customer-visible impact.</li>
+<li><strong>Reliability and sustainable on-call</strong>: Led a
+reliability push over one to two years mid-tenure, adopting on-call
+practices a teammate brought. As a team, cut on-call incidents from
+roughly weekly to roughly quarterly, with an on-call rotation the team
+could sustain and strong retention.</li>
 <li><strong>Analytics data pipeline</strong>: Led a transition team that
 took ownership of a neglected analytics pipeline and modernized it.</li>
 <li><strong>Developing people</strong>: Grew multiple junior engineers
-into senior software engineer and engineering manager roles, and
-mentored engineers across teams. Led interviewing and hiring. Top
+into senior software engineer and engineering manager roles, mentored
+engineers across teams, and coached engineers outside the team in
+Kantata’s distributed coaching program. Led interviewing and hiring. Top
 Performer Award, 2021.</li>
 </ul>
 <h3 id="lead-developer-co-founder">Lead Developer, Co-founder</h3>
